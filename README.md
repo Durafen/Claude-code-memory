@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/durafen-claude-code-memory-badge.png)](https://mseep.ai/app/durafen-claude-code-memory)
+
 # Claude Code Memory - Transform Claude into a 10x Senior Architect 🚀
 
 ## 🔥 Regular Claude vs God Mode Claude
